@@ -5,6 +5,11 @@ An Android app that lists Turkey's provinces and opens a detail page with the ci
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-API%2023%2B-3DDC84?logo=android&logoColor=white)
 
+<p>
+  <img src="docs/screenshots/list.png" alt="Province list" width="260">
+  <img src="docs/screenshots/detail.png" alt="City detail" width="260">
+</p>
+
 ## How it works
 
 - `MainActivity` builds the province list and shows it in a `ListView`
